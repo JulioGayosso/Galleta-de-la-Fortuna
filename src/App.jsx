@@ -23,14 +23,22 @@ function App() {
   };
 
   return (
-    <div style={objPhotos}>
-      <h1 className="text-3xl font-bold text-red-700">Galleta De La Fortuna</h1>
+    <div
+      style={objPhotos}
+      className="min-h-screen bg-cover bg-center flex justify-center items-center px-4"
+    >
+      <h1 className="absolute top-20 text-3xl uppercase font-bold text-center drop-shadow-lg stroke text-white">Galleta De La Fortuna</h1>
 
-      <Phrase phraseSelected={phraseSelected} />
-      <BtnPhrase
-        setPhraseSelected={setPhraseSelected}
-        setBgSelected={setBgSelected}
-      />
+      <article className="max-w-[400px] bg-white p-6 rounded-2xl shadow-2xl">
+        <Phrase phraseSelected={phraseSelected} />
+        <BtnPhrase
+          setPhraseSelected={setPhraseSelected}
+          setBgSelected={setBgSelected}
+        />
+      </article>
+
+      <footer className="absolute bottom-20 bg-indigo-950/75 p-5 rounded-lg text-white
+        ">{phraseSelected.author}</footer>
     </div>
   );
 }

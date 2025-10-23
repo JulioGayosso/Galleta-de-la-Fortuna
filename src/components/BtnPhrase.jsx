@@ -13,7 +13,7 @@ const BtnPhrase = ({ setPhraseSelected, setBgSelected }) => {
   return (
     <button
       onClick={changePhrase}
-      className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
+      className="hover:scale-125 transition-transform cursor-pointer ml-auto block bg-indigo-700 py-2 px-4 rounded-xl"
     >
       Da click aqui
     </button>

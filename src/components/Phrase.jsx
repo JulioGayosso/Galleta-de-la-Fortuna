@@ -1,7 +1,7 @@
 const Phrase = ({ phraseSelected }) => {
   return (
     <div>
-      <p>{phraseSelected.phrase}</p>
+      <p className="text-center font-semibold mb-6">{phraseSelected.phrase}</p>
     </div>
   );
 };
